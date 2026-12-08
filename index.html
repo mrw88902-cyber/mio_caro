@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>بحبك ✨</title>
+
+<meta content="#210e19" name="theme-color"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap"/><style>
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:#fbf3ec;color:#46262f;font:16px/1.9 Tajawal,Tahoma,sans-serif;overflow-x:hidden}
+h1,h2,.sub-h,.brand{font-family:'Aref Ruqaa',Tahoma,serif;color:#8c2f4b;line-height:1.5}
+h2{font-size:30px;margin:0 0 20px}a{color:inherit;text-decoration:none}
+button,input{font:inherit}button{cursor:pointer;min-height:44px;border:2px solid #8c2f4b;border-radius:30px;background:#8c2f4b;color:#fff;padding:6px 20px}
+button:disabled{opacity:.5}:focus-visible{outline:3px solid #66733a;outline-offset:3px}
+input{width:100%;min-width:0;min-height:50px;padding:10px 16px;border:2px solid #d9b8b4;border-radius:14px;background:#fff;color:#46262f}
+.container{width:min(100% - 32px,680px);margin:auto}
+.skip-link{position:fixed;top:-100px}.skip-link:focus{top:8px;background:#fff;z-index:50;padding:8px}
+#lock-screen{margin:7vh auto;max-width:420px;text-align:center;background:#fff;border-radius:28px;padding:32px 24px;border-top:12px solid #66733a;box-shadow:0 12px 40px #8c2f4b1c}
+.planet-art{font-size:48px;color:#8c2f4b}.planet-art .orbit,.planet-art i,.planet-art b{display:none}
+.reveal-password{position:absolute;left:5px;top:3px;background:none;border:0;color:#8c2f4b;padding:0 10px}.password-wrap{position:relative}.btn-main{width:100%;margin-top:12px}
+#main-content{padding-bottom:100px}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 0}.brand{font-size:28px}.lock-again,.reveal-btn{background:none;color:#8c2f4b}
+.section-nav{position:fixed;z-index:20;bottom:0;left:0;right:0;display:flex;justify-content:safe center;overflow-x:auto;gap:4px;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:4px solid #66733a}
+.section-nav a{flex:0 0 auto;padding:6px 14px;border-radius:20px;font-size:14px}.section-nav a.active{background:#8c2f4b;color:#fff}
+.hero,.header{text-align:center}.header h1{font-size:34px;direction:ltr;margin:4px}.hero-symbol{font-size:56px;color:#8c2f4b}
+.counter-box,.next-counter,.surprise,.audio-player,.heart-pick,.chat-box-container,.about-item{background:#fff;border:1px solid #ead3cc;border-radius:22px;padding:20px;margin:16px 0}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}.timer-unit{background:#f6e3df;border-radius:14px;padding:8px 2px}.timer-unit span{display:block;font-size:28px;font-weight:700}
+.audio-player audio{width:100%}
+.timeline-box,.about-her,.photos-box,.love-box,.final-letter,.chat-box-container{margin-top:56px}
+.timeline-item{position:relative;border-right:8px solid #66733a;margin-right:10px;padding:0 28px 28px 0}
+.timeline-item:before{content:'';position:absolute;right:-15px;top:4px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid #8c2f4b}
+.timeline-date{font:700 21px 'Aref Ruqaa',serif;color:#8c2f4b}.timeline-text{margin:4px 0;background:#fff;border-radius:16px;padding:12px 16px}
+.timeline-item:last-child{border-color:transparent}
+.photo-card{background:#fff;padding:12px 12px 16px;border-radius:8px;box-shadow:0 6px 24px #46262f26;text-align:center}
+.photo-card img{display:block;width:100%;height:320px;object-fit:cover;cursor:zoom-in;-webkit-user-drag:none}
+.photo-frame{min-height:320px;background:#f1dfda}.photo-frame.missing img{display:none}.photo-number{display:none}.photo-card h4{margin:10px 0 0;color:#8c2f4b}.photo-card p{margin:0;font-size:15px}
+#photos .photo-grid{display:grid;max-width:340px;margin:auto}
+#photos .photo-card{grid-area:1/1;touch-action:pan-y;user-select:none;transition:transform .25s}
+.next-photo{display:block;margin:22px auto 0}
+#places .photo-card{display:none}#places .photo-card.on{display:block}
+.thumbs{display:flex;gap:8px;margin-top:12px}.thumbs button{flex:1;min-width:0;padding:0;height:62px;border-radius:10px;overflow:hidden;border-color:transparent;background:#f1dfda;color:#8c2f4b}.thumbs button[aria-pressed=true]{border-color:#8c2f4b}.thumbs img{width:100%;height:100%;object-fit:cover}
+.love-box{text-align:center}.heart-btn{background:none;border:0;font-size:60px}.reasons{list-style-position:inside;padding:0;text-align:right}.reasons li,.todo-list label{background:#fff;border-radius:14px;padding:10px 14px;margin-bottom:8px}
+.todo-list{list-style:none;padding:0;text-align:right}.todo-list label{display:flex;gap:10px;align-items:center}.todo-list input{width:20px;min-height:0;height:20px;accent-color:#8c2f4b}.todo-list input:checked+span{text-decoration:line-through}
+.envelope summary{list-style:none;cursor:pointer;text-align:center;background:#8c2f4b;color:#fff;border-radius:18px;padding:28px}.envelope summary::-webkit-details-marker{display:none}.seal{display:block;font-size:40px}
+.envelope[open] .env-open,.envelope:not([open]) .env-close{display:none}
+.paper{margin-top:14px;padding:24px 20px;border-radius:8px;font-size:18px;line-height:36px;background:repeating-linear-gradient(#fffdf7 0 35px,#e3cfc6 35px 36px);box-shadow:0 8px 28px #46262f22}.paper p{margin:0 0 36px}.paper h2{line-height:72px;margin:0}
+.envelope[open] .paper p{animation:line .8s both}.paper p:nth-of-type(2){animation-delay:.9s!important}.paper p:nth-of-type(3){animation-delay:1.8s!important}.paper p:nth-of-type(4){animation-delay:2.7s!important}.paper p:nth-of-type(5){animation-delay:3.6s!important}
+@keyframes line{from{opacity:0;transform:translateY(10px)}}
+.chat-messages{height:280px;overflow:auto;display:flex;flex-direction:column;gap:8px;background:#fbf3ec;border-radius:14px;padding:12px}
+.chat-message{max-width:85%;padding:8px 14px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere}.my-message{align-self:flex-start;background:#8c2f4b;color:#fff}.other-message{align-self:flex-end;background:#fff}.chat-input-box{display:flex;gap:8px;margin-top:10px}
+footer{text-align:center;margin-top:40px}
+dialog{border:0;border-radius:16px;max-width:94vw;text-align:center}dialog img{max-width:100%;max-height:72svh}dialog::backdrop{background:#2a1219dd}
+.heart{position:fixed;bottom:-30px;color:#c76b84;pointer-events:none;animation:up 8s linear forwards;opacity:.4}@keyframes up{to{transform:translateY(-105vh);opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.heart{display:none}}
+
+body{background:#180d16;color:#f8e9ed}
+body.logged-in{background:linear-gradient(#180d16e8,#180d16ef),url('bg.jpg') center/cover fixed #180d16}
+h1,h2,.sub-h,.brand,.timeline-date,.photo-card h4,.planet-art,.hero-symbol,.lock-again,.reveal-btn,.reveal-password,.thumbs button{color:#f3d2c4}
+#lock-screen,.counter-box,.next-counter,.surprise,.audio-player,.heart-pick,.chat-box-container,.about-item,.timeline-text,.photo-card,.reasons li,.todo-list label{background:#33202c;border-color:#754b5d}
+.timer-unit,.photo-frame,.chat-messages,.thumbs button{background:#21121d}
+input{background:#190f19;color:#fae7e9;border-color:#795263}
+button{border-color:#e9b5ac;background:#e3b0ae;color:#3b202d}
+.lock-again,.reveal-btn,.reveal-password,.heart-btn{background:none}
+.section-nav{background:#251721;border-color:#754a5d}.section-nav a.active{background:#6e4254;color:#f4c8ba}
+#lock-screen{border-top-color:#d99cab}.timeline-item{border-color:#754a5d}.timeline-item:last-child{border-color:transparent}.timeline-item:before{background:#180d16;border-color:#d6a29e}
+.thumbs button[aria-pressed=true]{border-color:#e9b5ac}
+.my-message{background:#845363}.other-message{background:#4e3543}
+dialog{background:#21151f;color:#f4d9df}
+.envelope summary{display:grid;justify-items:center;gap:8px;max-width:420px;margin:auto;color:#3b202d;font-weight:700;background:linear-gradient(to bottom right,transparent 49.6%,#d99cab 50%) top/100% 55% no-repeat,linear-gradient(to bottom left,transparent 49.6%,#d99cab 50%) top/100% 55% no-repeat,#edc4b5}
+.seal{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#8c3550}
+.paper{color:#46262f}.paper h2{color:#8c3550}
+.heart{top:-40px;bottom:auto;z-index:15;font-size:22px;color:#e59aae;opacity:.6;animation:fall 8s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(40deg);opacity:0}}@media(prefers-reduced-motion:reduce){.heart{display:none}}
+</style></head>
+<body><div aria-hidden="true" class="ambient"><i></i><i></i><i></i></div><a class="skip-link" href="#memories">تخطي إلى الذكريات</a><div class="container"><div id="lock-screen"><span class="eyebrow">حكاية ليها مكان</span><div aria-hidden="true" class="planet-art"><div class="orbit"></div><span>♡</span><i>✦</i><b>✧</b></div>
+<h1 class="lock-title">كوكبنا✨</h1>
+<p class="lock-subtitle">
+            المكان ده لينا انا وانتي  بس
+        </p>
+
+
+<form id="unlockForm"><div class="password-wrap"><input aria-describedby="lockError" aria-label="كلمة السر" autocomplete="off" id="passInput" inputmode="text" placeholder="كلمة السر" required="" type="password"/><button aria-label="إظهار كلمة السر" aria-pressed="false" class="reveal-password" type="button">إظهار</button></div><button class="btn-main" type="submit">
+             ادخلي 
+         ❤️
+        </button><p aria-live="polite" class="status-message" id="lockError" role="status"></p></form>
+<p class="lock-hint">
+            مستنيكي جوا ❤️
+        </p></div><main hidden="True" id="main-content"><div class="topbar"><a class="brand" href="#home">كوكبنا<span>✦</span></a><button class="lock-again" type="button">قفل الموقع <span aria-hidden="true">♡</span></button></div><nav aria-label="أقسام الموقع" class="section-nav"><a href="#memories">ذكرياتنا</a><a href="#about">إنتي بالنسبالي</a><a href="#photos">صورنا</a><a href="#places">أماكننا</a><a href="#love">مفاجآت</a><a href="#letter">رسالتي</a><a href="#chat">نتكلم؟</a></nav><section class="hero" id="home"><div class="header"><span class="eyebrow">إلى أجمل صدفة في حياتي</span><div aria-hidden="true" class="hero-symbol">♡<span>✦</span></div>
+<h1>my fav person❤️</h1>
+<p>وجودك في حياتي بيدي لكل حاجة معنى.</p>
+</div><div class="counter-box">
+<h3>
+                من الحظه دي بدأت كل حاجه ✨
+            </h3>
+<div class="timer">
+<div class="timer-unit">
+<span id="days">0</span>
+<small>يوم</small>
+</div>
+<div class="timer-unit">
+<span id="hours">0</span>
+<small>ساعة</small>
+</div>
+<div class="timer-unit">
+<span id="minutes">0</span>
+<small>دقيقة</small>
+</div>
+<div class="timer-unit">
+<span id="seconds">0</span>
+<small>ثانية</small>
+</div>
+</div>
+</div></section><section class="next-counter" id="nextCounter" hidden><h3 id="nextTitle"></h3><div class="timer"><div class="timer-unit"><span id="nDays">0</span><small>يوم</small></div><div class="timer-unit"><span id="nHours">00</span><small>ساعة</small></div><div class="timer-unit"><span id="nMin">00</span><small>دقيقة</small></div><div class="timer-unit"><span id="nSec">00</span><small>ثانية</small></div></div></section>
+<div class="surprise" id="surprise" hidden><p id="surpriseText"></p></div>
+<div class="audio-player">
+<p>🎵 ❤️خليك معايا</p>
+<button aria-label="تشغيل الأغنية" class="play-btn" onclick="toggleAudio()">
+                تشغيل / إيقاف الأغنية ▶️
+            </button>
+<audio controls="" id="bgMusic" preload="none" style="width: 100%;">
+<source src="song.mp3" type="audio/mpeg"/>
+                متصفحك لا يدعم تشغيل هذا الملف.
+            </audio>
+<p class="media-status" id="audioStatus" role="status"></p></div><div class="timeline-box" id="memories"><span class="section-kicker">01 / الحكاية</span>
+<h2>ذكرياتنا سوا 🗓️</h2>
+<div class="timeline-item">
+<span class="timeline-date">من 4 سنين</span>
+<p class="timeline-text">
+                    كنت بحبك في السكوتي وفي سرّي، وبدعي ربنا تفضلي معايا.
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">ليالي رمضان ⚽🌙</span>
+<p class="timeline-text">
+                    لما كنت بلعب كورة تحت البيت كل يوم في رمضان.. وأنتِ واقفة في البلكونة بتتفرجي عليا، وعلى فكرة.. كنت باخد بالي ومتابع نظراتك 👀❤️
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">أيام ثانوي 🏫👀</span>
+<p class="timeline-text">
+                    فاكرة أيام ثانوي؟ أيام امتحانات الثانوية لما كنت بتيجي المدرسة عشان تدخلي حاجات لأخوكي، وتسيبيلي حاجتك .. كنت ببقى واقف بره مستنيكي قلقان وبقول في سري أنا إيه اللي مدخلني في الفلم ده بس 😂! بس بصراحه كنت دايما واقف وحاطط ايدي علي قلبي لحد ما تطلعي وبرضو بصراحة؟ كنت بكون مبسوط إني واقف بشوفك وبتكلم معاكي وسط كل الدوشة دي.. كانت أحلى ساعة في اليوم.
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">لما الشماتة لفّت ورجعتلك 😂❤️</span>
+<p class="timeline-text">
+                    فاكرة لما كنا في درس مستر محمد وكنت قاعد أضحك أنا وهشام، والأستاذ قفشني وسألني وأنتِ قعدتي تضحكي عليا وتتشمتي؟ بعدها بكام يوم بس عند البشمهندس، راح مديكي سؤال مفاجأة وخلاكي تدفعي 5 جنيه!! 😂
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">بداية حكايتنا والاستوريهات 🎵📱</span>
+<p class="timeline-text">
+                    أيام ما كنا بنفضل نلمح لبعض بالأغاني في الاستوريهات.. لحد ما نزلت استوري لشات، فافتكرتِ إن التلميحات دي لحد تاني ونزلتي استوري يبان منها إن الكلام مش ليا. ساعتها جريت بأسرع ما عندي وقلتلك لااااا طبعاً ليكي أنتِ! واعترفتلك بحبي، وفضلنا طول اليوم ده لحد الصبح مش بنام ومش مصدق.. بحبك حب ما يتوصفش والله!
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">15 أغسطس 2026 - 11:46 PM</span>
+<p class="timeline-text">
+                    اليوم اللي اعترفتلك فيه بحبي وأول كلام حقيقي بيننا.. أحلى لحظة في حياتي ✨
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">3-11 💗👀</span>
+<p class="timeline-text">
+                عباسيه عتبه منيب سدات حلوان رحله محفوره في العقل والقلب
+                </p>
+</div>
+<div class="timeline-item">
+<span class="timeline-date">وقعة سلم المترو 😂</span>
+<p class="timeline-text">
+                فاكره لما كنتي نازلة من سلم المترو ووقعتي بالسلو موشن 😂😂 وأنا واقف بتفرج وميت ضحك عليكي 😂
+                </p>
+</div>
+<div class="timeline-item"><span class="timeline-date">لسه مكملين</span></div></div><div class="about-her" id="about"><span class="section-kicker">02 / من قلبي</span>
+<h2>إنتي بالنسبالي إيه ❤️</h2>
+<div class="about-item">
+<h4>إنتي بالنسبالي إيه</h4>
+<p>إنتي قلبي وروحي وحب عمري. إنتي الحاجة اللي لما الدنيا تتعبني، بلاقيها واقفة مستنياني. وجودك في حياتي لوحده بيفكرني إن الدنيا لسه فيها حاجات حلوة، وإن مهما حصل، ليا حد وجوده بيهوّن عليا حاجات كتير.</p>
+</div>
+<div class="about-item">
+<h4>اللي بحبه فيكي</h4>
+<p>بحب جنانك وهبلك أوي، وبحب إني بعرف أتكلم معاكي جد وأرتاح. أكتر حاجة بتخليني أحبك إنك بتحسي بيا من غير ما أقول حاجة، ولما أبقى مضايق بلاقيكي حسيتي بيا من نفسك. وبحب شياكتك وطريقتك في إنك دايماً محافظة على نفسك وعلى دينك، وده بيخليني فخور بيكي وواثق فيكي.</p>
+</div>
+<div class="about-item">
+<h4>إنتي في عيني إيه</h4>
+<p>إنتي في عيني الأميرة بتاعتي، زي ما دايماً بقولك. مهما حاولت أوصف، مش هعرف أوفيكي حقك، بس إنتي أجمل وأغلى حد في الدنيا، ومكانتك عندي عمرها ما هتبقى عادية. ومفيش حد شبهك، وأنا عمري ما بقارنك بحد.</p>
+</div>
+<div class="about-item">
+<h4>نفسي تفضلي عارفة دايماً ❤️</h4>
+<p>نفسي تفضلي عارفة إني هعمل أي حاجة علشان خاطرك، وعلشان تبقي معايا ونصيبي. وإن عيني عمرها ما هتشوف غيرك. ومهما حصل أو الدنيا خدتنا في أي اتجاه، هفضل متمسك بيكي، ونفضل لبعض زي ما إحنا، ونعيش كل الحاجات الحلوة اللي مستنيانا سوا.
+<br/><br/>
+بحبككك يا أميرتي</p>
+</div>
+</div><div class="photos-box" id="photos"><span class="section-kicker">03 / لحظاتنا</span>
+<h2>نظرتنا لي بعض ❤️</h2>
+
+
+<div class="photo-grid"><div class="photo-card"><span aria-hidden="true" class="photo-number">01</span>
+<div class="photo-frame"><img alt="حكايتنا" aria-label="تكبير الصورة: حكايتنا" decoding="async" loading="lazy" role="button" src="10.jpg" tabindex="0"/></div>
+<h4>نظرة مبتتنسيش👀❤️</h4>
+<p>يا بخت اللحظة اللي عينيكي اختارت تبصلي فيها كده. لسه فاكرها كأنها امبارح.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">02</span>
+<div class="photo-frame"><img alt="ذكرى " aria-label="تكبير الصورة: ذكرى " decoding="async" loading="lazy" role="button" src="11.jpg" tabindex="0"/></div>
+<h4>ذكرى مش عادية💗💗</h4>
+<p>مكان عادي بالنسبة للناس، بس بالنسبالي بقى أحلى مكان، عشان إنتي كنتي فيه.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">03</span>
+<div class="photo-frame"><img alt="النظرة" aria-label="تكبير الصورة: النظرة" decoding="async" loading="lazy" role="button" src="2.jpg" tabindex="0"/></div>
+<h4>النظرة دي.. 😊</h4>
+<p>النظرة دي قالتلي كل حاجة من غير ولا كلمة.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">04</span>
+<div class="photo-frame"><img alt="أميرتي" aria-label="تكبير الصورة: أميرتي" decoding="async" loading="lazy" role="button" src="8.jpg" tabindex="0"/></div>
+<h4>أميرتي وحبيبتي 👑</h4>
+<p>أميرتي، وهفضل أقولها لحد ما تصدقي.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">05</span>
+<div class="photo-frame"><img alt="جنوننا" aria-label="تكبير الصورة: جنوننا" decoding="async" loading="lazy" role="button" src="3.jpg" tabindex="0"/></div>
+<h4>جنوننا سوا 🤪</h4>
+<p>أحلى حاجة إننا مع بعض نبقى على طبيعتنا، ونضحك على أي حاجة.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">06</span>
+<div class="photo-frame"><img alt="عكس بعض" aria-label="تكبير الصورة: عكس بعض" decoding="async" loading="lazy" role="button" src="4.jpg" tabindex="0"/></div>
+<h4>عكس بعض بس بنكمل بعض ✨</h4>
+<p>يمكن مختلفين في حاجات كتير، بس دايماً بنكمل بعض.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">07</span>
+<div class="photo-frame"><img alt="قلب كبير" aria-label="تكبير الصورة: قلب كبير" decoding="async" loading="lazy" role="button" src="5.jpg" tabindex="0"/></div>
+<h4>قلب كبير ❤️</h4>
+<p>قلبك الكبير ده من أحلى حاجات فيكي.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">08</span>
+<div class="photo-frame"><img alt="للعمر كله" aria-label="تكبير الصورة: للعمر كله" decoding="async" loading="lazy" role="button" src="6.jpg" tabindex="0"/></div>
+<h4>للعمر كله سوا 👵👨</h4>
+<p>نفسي كل الحاجات الحلوة اللي جاية نعيشها سوا، واحدة واحدة.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">09</span>
+<div class="photo-frame"><img alt="الأمان" aria-label="تكبير الصورة: الأمان" decoding="async" loading="lazy" role="button" src="7.jpg" tabindex="0"/></div>
+<h4>الأمان والحنية 🧸</h4>
+<p>جنبك بحس بالأمان، ووجودك لوحده بيريحني.</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">10</span>
+<div class="photo-frame"><img alt="الدفء" aria-label="تكبير الصورة: الدفء" decoding="async" loading="lazy" role="button" src="9.jpg" tabindex="0"/></div>
+<h4>الدفء والراحة 🐾</h4>
+<p>إنتي من الناس اللي وجودهم بيهوّن الدنيا كلها.</p>
+</div></div></div><div class="photos-box" id="places"><span class="section-kicker">04 / خروجاتنا</span>
+<h2>كل مكان فيه إحنا 📍</h2>
+<div class="photo-grid"><div class="photo-card"><span aria-hidden="true" class="photo-number">01</span>
+<div class="photo-frame"><img alt="عقدة واحدة" aria-label="تكبير الصورة: عقدة واحدة" decoding="async" loading="lazy" role="button" src="places1.jpg" tabindex="0"/></div>
+<h4>عقدة واحدة</h4>
+<p>نفس الإسورة على إيدي وإيدك، وحكايتنا مربوطة بنفس العقدة.<br/>📍 كافيه في وسط البلد</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">02</span>
+<div class="photo-frame"><img alt="في حضنك أمان" aria-label="تكبير الصورة: في حضنك أمان" decoding="async" loading="lazy" role="button" src="places2.jpg" tabindex="0"/></div>
+<h4>في حضنك أمان</h4>
+<p>كل ما صوابعي تلمس صوابعك، الدنيا بتهدى.<br/>📍 كافيه في وسط البلد</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">03</span>
+<div class="photo-frame"><img alt="إيدي ليكي" aria-label="تكبير الصورة: إيدي ليكي" decoding="async" loading="lazy" role="button" src="places3.jpg" tabindex="0"/></div>
+<h4>إيدي ليكي</h4>
+<p>قعدة بسيطة وقهوة، وإنتِ كل اللي محتاجه.<br/>📍 كافيه في وسط البلد</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">04</span>
+<div class="photo-frame"><img alt="معاكي لآخر العمر" aria-label="تكبير الصورة: معاكي لآخر العمر" decoding="async" loading="lazy" role="button" src="places4.jpg" tabindex="0"/></div>
+<h4>معاكي لآخر العمر</h4>
+<p>إيدينا متشابكة، وأنا وعدتك: هفضل معاكي.<br/>📍 كافيه في وسط البلد</p>
+</div><div class="photo-card"><span aria-hidden="true" class="photo-number">05</span>
+<div class="photo-frame"><img alt="اندومي وسط البلد" aria-label="تكبير الصورة: اندومي وسط البلد" decoding="async" loading="lazy" role="button" src="places5.jpg" tabindex="0"/></div>
+<h4>اندومي وسط البلد 🍜</h4>
+<p>عارف إنك مجنونة اندومي، فجبتهالك على الرصيف 😂 والأحلى إنك كنتي جنبي.<br/>📍 وسط البلد</p>
+</div></div></div><div class="love-box" id="love"><span class="section-kicker">05 / مفاجآت صغيرة</span>
+<h2>اضغطي على قلبي ♡</h2>
+<div class="heart-pick"><button class="heart-btn" id="heartBtn" type="button" aria-label="اضغطي لرسالة جديدة">❤️</button><p id="heartMsg" role="status">اضغطي على القلب، وفي كل مرة هتلاقي كلمة ليكي.</p></div>
+<h3 class="sub-h">عشر أسباب بحبك</h3>
+<ol class="reasons" id="reasons"></ol><button class="reveal-btn" id="revealBtn" type="button">اكشفي سبب</button>
+<h3 class="sub-h">حاجات هنعملها سوا</h3>
+<ul class="todo-list" id="todoList"></ul></div>
+<div class="final-letter" id="letter"><span class="section-kicker">06 / ليكي إنتي</span><details class="envelope"><summary><span class="seal" aria-hidden="true">💌</span><span class="env-open">افتحي الجواب</span><span class="env-close">اقفلي الجواب</span></summary><div class="paper"><h2>وفي الآخر… بحبك</h2><p>أنا اخترتك من زمان، من قبل ما تعرفي. وكل يوم بيعدي بختارك تاني.</p><p>بحب إني بعرف أتكلم معاكي وأرتاح، وبحب ضحكنا على أي حاجة حتى لو تافهة. وجودك بيهوّن عليا حاجات كتير، يمكن أكتر ما انتي واخدة بالك.</p><p>مش هقولك إن الأيام كلها هتبقى حلوة، بس أنا جنبك في الحلو والوحش.</p><p>ربنا يتمملنا على خير ويجمعنا في بيت واحد.</p><p>بحبك يا أميرتي ❤️</p></div></details></div><div class="chat-box-container" id="chat">
+<h2>شاتنا  ❤️</h2><p class="chat-status" id="chatStatus" role="status">الشات بيتصل بعد فتح الموقع.</p>
+<div aria-label="الرسائل" class="chat-messages" id="chatMessages" role="log"></div>
+<div class="chat-input-box">
+<input aria-label="رسالتك" autocomplete="off" id="chatInput" maxlength="2000" placeholder="اكتبي رسالتك هنا..." type="text"/>
+<button disabled="" id="sendBtn">إرسال</button>
+</div>
+<p class="chat-note">الرسائل بتتحفظ في الشات المشترك.</p></div><footer><span>♡</span><p>كوكبنا · المكان ده ليكي إنتي بس</p><a href="#home">نرجع لفوق ↑</a></footer></main></div><dialog id="photoDialog"><button aria-label="إغلاق الصورة" class="close-photo" type="button">×</button><img alt=""/><p></p></dialog><script>const $=id=>document.getElementById(id);
+let opened=false,counterTimer,heartTimer;
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function checkPassword(){
+ if(opened)return;
+ const input=$('passInput');
+ const correctPasswords=[
+    "3/11",
+    "3-11",
+    "03/11",
+    "٣/١١"
+        ];
+ if(!correctPasswords.includes(input.value.trim())){
+  $('lockError').textContent='الباسورد مش صح، جربي تاني ♡';
+  input.setAttribute('aria-invalid','true');input.focus();return;
+ }
+ opened=true;input.value='';input.removeAttribute('aria-invalid');$('lockError').textContent='';
+ $('lock-screen').hidden=true;$('main-content').hidden=false;document.body.classList.add('logged-in');
+ startCounter();createHearts();window.scrollTo(0,0);
+ try{const m=$('bgMusic');m.currentTime=0;const pr=m.play();if(pr&&pr.catch)pr.catch(()=>{});}catch(e){}
+ document.querySelector('.brand').focus({preventScroll:true});
+ window.dispatchEvent(new Event('site-unlocked'));
+}
+$('unlockForm').addEventListener('submit',e=>{e.preventDefault();checkPassword()});
+document.querySelector('.reveal-password').addEventListener('click',e=>{
+ const show=$('passInput').type==='password';$('passInput').type=show?'text':'password';
+ e.currentTarget.textContent=show?'إخفاء':'إظهار';e.currentTarget.setAttribute('aria-label',show?'إخفاء كلمة السر':'إظهار كلمة السر');e.currentTarget.setAttribute('aria-pressed',show);
+});
+document.querySelector('.lock-again').addEventListener('click',()=>{
+ opened=false;$('main-content').hidden=true;$('lock-screen').hidden=false;document.body.classList.remove('logged-in');
+ $('bgMusic').pause();clearInterval(counterTimer);clearInterval(heartTimer);window.scrollTo(0,0);$('passInput').focus();
+ window.dispatchEvent(new Event('site-locked'));
+});
+function startCounter(){
+ const startDate=new Date('2026-08-15T23:46:00');
+ function update(){const seconds=Math.max(0,Math.floor((Date.now()-startDate)/1000));
+  const values={days:Math.floor(seconds/86400),hours:Math.floor(seconds%86400/3600),minutes:Math.floor(seconds%3600/60),seconds:seconds%60};
+  for(const [key,value]of Object.entries(values))$(key).textContent=String(value).padStart(key==='days'?1:2,'0');
+ }
+ clearInterval(counterTimer);update();counterTimer=setInterval(update,1000);
+}
+const music=$('bgMusic'),playButton=document.querySelector('.play-btn');
+function updatePlayButton(){playButton.textContent=music.paused?'تشغيل الأغنية ▷':'إيقاف الأغنية Ⅱ';playButton.setAttribute('aria-label',music.paused?'تشغيل الأغنية':'إيقاف الأغنية')}
+async function toggleAudio(){if(music.paused){try{await music.play();$('audioStatus').textContent=''}catch(e){$('audioStatus').textContent='الأغنية مش متاحة دلوقتي. تأكدي إن ملف song.mp3 موجود جنب الصفحة.'}}else music.pause()}
+const audioUnavailable=()=>{$('audioStatus').textContent='الأغنية مش متاحة دلوقتي. تأكدي إن ملف song.mp3 موجود جنب الصفحة.'};
+music.addEventListener('error',audioUnavailable);music.querySelector('source').addEventListener('error',audioUnavailable);
+music.addEventListener('play',updatePlayButton);music.addEventListener('pause',updatePlayButton);updatePlayButton();
+function createHearts(){if(reducedMotion)return;clearInterval(heartTimer);heartTimer=setInterval(()=>{
+ if(document.hidden||!opened)return;
+ const h=document.createElement('span');h.className='heart';h.textContent='♡';h.setAttribute('aria-hidden','true');h.style.left=Math.random()*95+'vw';document.body.append(h);setTimeout(()=>h.remove(),8200);
+},900)}
+const photoDialog=$('photoDialog');
+function openPhoto(img){if(!img.complete||!img.naturalWidth)return;photoDialog.querySelector('img').src=img.src;photoDialog.querySelector('img').alt=img.alt;photoDialog.querySelector('p').textContent=img.closest('.photo-card').querySelector('h4').textContent;photoDialog.showModal()}
+for(const img of document.querySelectorAll('.photo-card img')){
+ const missing=()=>{const frame=img.parentElement;frame.classList.add('missing');img.removeAttribute('tabindex');img.removeAttribute('role');if(!frame.querySelector('.photo-fallback')){const label=document.createElement('span');label.className='photo-fallback';label.textContent='الصورة مش موجودة ضمن ملفات الصفحة';frame.append(label)}};
+ img.addEventListener('error',missing);if(img.complete&&!img.naturalWidth)missing();
+ img.addEventListener('click',()=>openPhoto(img));img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPhoto(img)}});
+}
+document.querySelector('.close-photo').addEventListener('click',()=>photoDialog.close());
+photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close()});
+if('IntersectionObserver'in window){const links=document.querySelectorAll('.section-nav a');const observer=new IntersectionObserver(entries=>{for(const entry of entries)if(entry.isIntersecting)for(const link of links)link.classList.toggle('active',link.hash==='#'+entry.target.id)},{rootMargin:'-20% 0px -65% 0px',threshold:0});for(const link of links){const el=document.querySelector(link.hash);if(el)observer.observe(el)}}
+</script><script type="module">// The visual password screen is not server-side access control.
+// Protect private data with Firebase Authentication and Realtime Database rules.
+let chatStarted=false,chatVisible=false,unsubscribeMessages=null;
+const status=document.getElementById('chatStatus');
+const sendButton=document.getElementById('sendBtn');
+const chatInput=document.getElementById('chatInput');
+const chatMessages=document.getElementById('chatMessages');
+let currentUserId=null,sending=false,db,auth,api,messagesRef;
+function showStatus(text){status.textContent=text}
+function addMessage(snapshot){
+ const data=snapshot.val();if(!data||typeof data.text!=='string')return;
+ if(document.getElementById('msg-'+snapshot.key))return;
+ const nearBottom=chatMessages.scrollHeight-chatMessages.scrollTop-chatMessages.clientHeight<80;
+ const row=document.createElement('div');row.id='msg-'+snapshot.key;
+ row.className='chat-message '+(data.sender===currentUserId?'my-message':'other-message');
+ row.dir='auto';row.textContent=data.text;chatMessages.append(row);
+ while(chatMessages.children.length>100)chatMessages.firstElementChild.remove();
+ if(nearBottom)chatMessages.scrollTop=chatMessages.scrollHeight;
+}
+function listen(){
+ if(unsubscribeMessages||!chatVisible||!currentUserId)return;
+ unsubscribeMessages=api.onChildAdded(api.query(messagesRef,api.limitToLast(100)),addMessage,()=>{
+  showStatus('مش قادرين نحمّل الرسائل. راجعي اتصالك وإعدادات الشات.');
+ });
+}
+async function startChat(){
+ chatVisible=true;
+ if(chatStarted){listen();return}
+ chatStarted=true;showStatus('جاري الاتصال بالشات…');
+ try{
+  const [appModule,authModule,dbModule]=await Promise.all([
+   import('https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js'),
+   import('https://www.gstatic.com/firebasejs/10.8.0/firebase-auth.js'),
+   import('https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js')
+  ]);
+  const firebaseConfig={
+      apiKey: "AIzaSyAPYJt5YFdGQH2XFYqkkJi7WHxQw9BLvQc",
+      authDomain: "my-life-f3893.firebaseapp.com",
+      databaseURL: "https://my-life-f3893-default-rtdb.firebaseio.com",
+      projectId: "my-life-f3893",
+      storageBucket: "my-life-f3893.firebasestorage.app",
+      messagingSenderId: "229081546680",
+      appId: "1:229081546680:web:ca1c9a2120cd870e55594d",
+      measurementId: "G-77WGTEPVLP"
+    };
+  const app=appModule.getApps().length?appModule.getApp():appModule.initializeApp(firebaseConfig);auth=authModule.getAuth(app);db=dbModule.getDatabase(app);api=dbModule;messagesRef=api.ref(db,'messages');
+  const result=await authModule.signInAnonymously(auth);currentUserId=result.user.uid;
+  showStatus('الشات متصل ♡');sendButton.disabled=false;listen();
+ }catch(error){chatStarted=false;sendButton.disabled=true;showStatus('الشات مش متاح حالياً. محتاج إنترنت وإعدادات Firebase سليمة.');}
+}
+async function sendChatMessage(){
+ const text=chatInput.value.trim();if(!text||!currentUserId||sending||!chatVisible)return;
+ sending=true;sendButton.disabled=true;sendButton.textContent='بيتبعَت…';
+ try{await api.push(messagesRef,{sender:currentUserId,text,timestamp:api.serverTimestamp()});if(chatInput.value.trim()===text)chatInput.value='';showStatus('الرسالة اتبعتت ♡')}
+ catch(error){showStatus('الرسالة ما اتبعتتش. كلامك لسه موجود، جربي تاني.')}
+ finally{sending=false;sendButton.disabled=false;sendButton.textContent='إرسال';chatInput.focus()}
+}
+sendButton.addEventListener('click',sendChatMessage);
+chatInput.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();sendChatMessage()}});
+window.addEventListener('site-unlocked',startChat);
+window.addEventListener('site-locked',()=>{chatVisible=false;if(unsubscribeMessages){unsubscribeMessages();unsubscribeMessages=null}chatMessages.replaceChildren();document.querySelector('.envelope').open=false;chatInput.value=''});
+
+/* ====== عيد ميلادها: العدّاد بيحسب لأقرب 22 مايو، والرسالة بتظهر يوم 22 مايو كل سنة ====== */
+const BIRTHDAY_MONTH=5, BIRTHDAY_DAY=22;   // عيد ميلادها: 22 مايو. غيّرهم لو حبيت
+const NEXT_EVENT_TITLE='باقي على عيد ميلادك 🎂';
+const SURPRISE_TEXT='كل سنة وإنتي طيبة يا أحلى حاجة في حياتي. عيد ميلاد سعيد يا أميرتي 🎂❤️ ربنا يخليكي ليا وتفضلي دايماً مبسوطة.';
+const HEART_MSGS=["إنتي أحلى حاجة في يومي.", "وحشتيني حتى وإنتي جنبي.", "ضحكتك دي سبب إني فرحان.", "بحبك أكتر من إمبارح، وأقل من بكرة.", "إنتي بيتي وأماني.", "أنا محظوظ إنك ليا.", "كل حاجة حلوة فيها حاجة منك.", "مهما كبرنا هفضل أنبهر بيكي.", "إنتي نصيبي الحلو.", "ربنا يحفظك ليا.", "نفسي أشوفك مبسوطة دايماً.", "إنتي سبب إني بدعي ربنا كل يوم.", "بحب حتى زعلك، عشان بعرف أصالحك.", "معاكي الدنيا أخف.", "إنتي أجمل صدفة في حياتي.", "كل يوم معاكي بيبقى أحلى من اللي قبله.", "هفضل جنبك مهما حصل.", "قلبي ليكي لوحدك.", "إنتي مش بس حبيبتي، إنتي حياتي كلها.", "بحبك يا أميرتي، دايماً وأبداً."];
+const REASONS=["عشان ضحكتك بتنسيني أي يوم وحش.", "عشان بتحسي بيا من غير ما أتكلم.", "عشان معاكي بكون على طبيعتي بالظبط.", "عشان جنانك بيخلي أي يوم عادي حلو.", "عشان قلبك كبير وحنين على كل اللي حواليكي.", "عشان بتسمعيني لما أحتاج حد يسمعني.", "عشان إنتي صاحبتي قبل ما تبقي حبيبتي.", "عشان كل ما أبص في عينك بحس إني في المكان الصح.", "عشان ببساطة إنتي إنتي، ومفيش حد شبهك.", "عشان وجودك بيخليني عايز أبقى أحسن."];
+const TODOS=["نسافر مع بعض ونكتشف مكان جديد", "نبني بيتنا ونختار كل ركن فيه مع بعض", "نعدي أول سنة جواز وإحنا أحلى من بعض", "نعمل عمرة أو حج مع بعض", "نطبخ مع بعض ومنزعلش لو احترق الأكل", "نعمل ألبوم لصورنا اللي كبرت معانا"];
+(function(){
+ let n=0,last=-1,shown=0;
+ function render(){
+  const hb=$('heartBtn');hb.addEventListener('click',()=>{let k;do{k=Math.floor(Math.random()*HEART_MSGS.length)}while(k===last&&HEART_MSGS.length>1);last=k;$('heartMsg').textContent=HEART_MSGS[k];});
+  const ol=$('reasons');const rb=$('revealBtn');
+  rb.addEventListener('click',()=>{if(shown<REASONS.length){const li=document.createElement('li');li.textContent=REASONS[shown++];ol.appendChild(li);}if(shown>=REASONS.length){rb.hidden=true}else{rb.textContent='اكشفي سبب تاني ('+shown+'/'+REASONS.length+')'}});
+  const ul=$('todoList');let saved={};try{saved=JSON.parse(localStorage.getItem('kawkabnaTodo')||'{}')}catch(e){}
+  TODOS.forEach((t,i)=>{const li=document.createElement('li');const l=document.createElement('label');const c=document.createElement('input');c.type='checkbox';c.checked=!!saved[i];c.addEventListener('change',()=>{saved[i]=c.checked;try{localStorage.setItem('kawkabnaTodo',JSON.stringify(saved))}catch(e){}});const sp=document.createElement('span');sp.textContent=t;l.append(c,sp);li.appendChild(l);ul.appendChild(li)});
+ }
+ render();
+ let t2;
+ function startNext(){
+  const nw=new Date();let target=new Date(nw.getFullYear(),BIRTHDAY_MONTH-1,BIRTHDAY_DAY,0,0,0);if(target<=nw&&!(nw.getMonth()===BIRTHDAY_MONTH-1&&nw.getDate()===BIRTHDAY_DAY))target=new Date(nw.getFullYear()+1,BIRTHDAY_MONTH-1,BIRTHDAY_DAY,0,0,0);if(target<=nw){$('nextCounter').hidden=true;return;}
+  $('nextTitle').textContent=NEXT_EVENT_TITLE;$('nextCounter').hidden=false;
+  const up=()=>{const sec=Math.max(0,Math.floor((target-Date.now())/1000));
+   $('nDays').textContent=Math.floor(sec/86400);$('nHours').textContent=String(Math.floor(sec%86400/3600)).padStart(2,'0');$('nMin').textContent=String(Math.floor(sec%3600/60)).padStart(2,'0');$('nSec').textContent=String(sec%60).padStart(2,'0');};
+  clearInterval(t2);up();t2=setInterval(up,1000);
+ }
+ function checkSurprise(){
+  const now=new Date();
+  if(now.getMonth()===BIRTHDAY_MONTH-1&&now.getDate()===BIRTHDAY_DAY){$('surpriseText').textContent=SURPRISE_TEXT;$('surprise').hidden=false;}
+ }
+ window.addEventListener('site-unlocked',()=>{startNext();checkSurprise()});
+ window.addEventListener('site-locked',()=>{clearInterval(t2);$('nextCounter').hidden=true;$('surprise').hidden=true});
+})();
+</script><script>
+(()=>{
+const deck=document.querySelector('#photos .photo-grid'),cards=[...deck.children];
+function stack(){cards.forEach((c,i)=>{c.style.zIndex=cards.length-i;c.style.transform=`rotate(${i?(i%2?4:-4):0}deg)`;c.style.visibility=i<3?'visible':'hidden';c.inert=i>0})}
+const next=()=>{cards.push(cards.shift());stack()};
+let x=null,dragged=false;
+deck.addEventListener('pointerdown',e=>{x=e.clientX;dragged=false});
+deck.addEventListener('pointermove',e=>{if(x===null)return;const d=e.clientX-x;if(Math.abs(d)>8)dragged=true;cards[0].style.transform=`translateX(${d}px) rotate(${d/20}deg)`});
+const end=e=>{if(x===null)return;const d=e.clientX-x;x=null;e.type==='pointerup'&&Math.abs(d)>60?next():stack()};
+addEventListener('pointerup',end);addEventListener('pointercancel',end);
+deck.addEventListener('click',e=>{if(dragged){e.stopPropagation();dragged=false}},true);
+const b=document.createElement('button');b.type='button';b.className='next-photo';b.textContent='الصورة اللي بعدها';b.onclick=next;deck.after(b);stack();
+const grid=document.querySelector('#places .photo-grid'),places=[...grid.children],bar=document.createElement('div');bar.className='thumbs';
+const show=n=>{places.forEach((c,i)=>c.classList.toggle('on',i===n));[...bar.children].forEach((t,i)=>t.setAttribute('aria-pressed',i===n))};
+places.forEach((c,i)=>{const t=document.createElement('button'),m=document.createElement('img');t.type='button';m.src=c.querySelector('img').getAttribute('src');m.alt=c.querySelector('h4').textContent;t.append(m);t.onclick=()=>show(i);bar.append(t)});
+grid.after(bar);show(0);
+})();
+</script></body>
+</html>
